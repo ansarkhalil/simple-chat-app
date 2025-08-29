@@ -17,6 +17,8 @@ spring:
       hibernate:
         dialect: org.hibernate.dialect.MySQLDialect
 logging:
+  file:
+    name: logs/spring.log
   level:
     org:
       springframework:
